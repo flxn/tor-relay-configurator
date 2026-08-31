@@ -1,10 +1,12 @@
+
+
 # PHP Tor Relay Configurator
 *Powering [Tor-Relay.co](https://tor-relay.co)*
 
 ---
 
 ## Setup
-**SSL should alwys be used to secure ``curl | bash`` installation**
+**SSL should always be used to secure ``curl | bash`` installation**
 
 ### Nginx
 Add to server configuration
